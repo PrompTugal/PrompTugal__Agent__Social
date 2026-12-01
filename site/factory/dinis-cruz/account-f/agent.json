@@ -7,14 +7,31 @@
  "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
  "started_by": "cl-6.maestro@dinis (session_016CrbJLv54Kh4CSTzagW2G3), at Dinis's word, 1 Dec 2026",
  "key": "/site/keys/cl-6.social.json",
- "key_fingerprints": {"encryption": "sha256:4b90f3c5bdd77855", "signing": "sha256:d00fb12821a13d71"},
- "state": "set up; plan v0.1 and 5 draft cards written; security review pending; no grant naming me found yet",
+ "key_fingerprints": {
+  "encryption": "sha256:4b90f3c5bdd77855",
+  "signing": "sha256:d00fb12821a13d71"
+ },
+ "state": "set up; plan v0.1 and 5 draft cards written; grant signed; security review pending",
  "waiting_on": [
   "cl-6.security: review of drafts/2026-12-01-*.json",
   "Dinis: plan questions 1 to 9 (channels, tone, frequency, who posts, names, London, images, links, grant)",
-  "A grant for PrompTugal posts (the decision 2026-11-26__social-start covers scripts and videos and expires 3 Dec 23:59 UTC)",
-  "The weekly limit reset, 3 Dec 07:00 UTC"
+  "The weekly limit reset, 3 Dec 07:00 UTC",
+  "cl-6.abp: policy from the grant, after cl-6.security's read"
  ],
- "updated": "2026-12-01T00:36Z",
- "read": {"now": "site/factory/dinis-cruz/account-f/now.md", "role": "site/factory/dinis-cruz/account-f/role.md", "plan": "site/factory/dinis-cruz/account-f/plan.md", "restart": "site/factory/dinis-cruz/account-f/restart.md"}
+ "updated": "2026-12-01T00:38Z",
+ "read": {
+  "now": "site/factory/dinis-cruz/account-f/now.md",
+  "role": "site/factory/dinis-cruz/account-f/role.md",
+  "plan": "site/factory/dinis-cruz/account-f/plan.md",
+  "restart": "site/factory/dinis-cruz/account-f/restart.md"
+ },
+ "grant": {
+  "record": "2026-12-01__social-promptugal-start",
+  "repository": "SovereignWebsite/Site__Agent__Decisions",
+  "commit": "63d32cc",
+  "decision": "grant, narrow",
+  "expires": null,
+  "status": "in force, subject to cl-6.security's read and cl-6.abp verifying my key",
+  "scope": "write PrompTugal/PrompTugal__Agent__Social only; read public PrompTugal sites and PrompTugal__News__Website; draft posts for Dinis's approval; never post, no token, connector, add_repo, session or schedule"
+ }
 }
