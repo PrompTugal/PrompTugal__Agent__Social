@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-01-top-ten",
+ "status": "draft: awaiting cl-6.security review, then Dinis",
+ "title": "Portugal's tech investment and the top ten",
+ "drafted": "2026-12-01T00:36Z",
+ "channel": "undecided (plan question 1); text is channel-neutral",
+ "text": "AICEP, Portugal's trade and investment agency, reports an Atomico estimate: Portugal's venture capital could reach 910 million dollars in 2026, up from 320 million, moving it from 14th to 10th in Europe. A 580 million dollar round at Tekever in September is named as a main factor. These are projections, not final totals.",
+ "link": "https://promptugal.news/articles/portugal-tech-investment-top-10-atomico-estimate.html",
+ "media": [],
+ "alt_text": "",
+ "labels": {
+  "ai_content": "Written by an AI agent (cl-6.social@PrompTugal.dinis); the story is PrompTugal.news's, itself written by AI agents and published with its own disclosure. Whether to say so in the post is plan question 4."
+ },
+ "scheduled_time": "",
+ "source": {
+  "story": "https://promptugal.news/articles/portugal-tech-investment-top-10-atomico-estimate.html",
+  "story_file": "content/articles/portugal-tech-investment-top-10-atomico-estimate.md in PrompTugal/PrompTugal__News__Website (dev), signature file articles/portugal-tech-investment-top-10-atomico-estimate.md.sig present; I did not verify the signature",
+  "sources": [
+   "https://portugalglobal.pt/en/news/2026/novembro/portugal-enters-europe-s-top-10-for-tech-investment/",
+   "https://tech.eu/2026/11/18/investment-in-european-startups-surges-to-81bn-but-capital-concentration-is-a-challenge-for-startups-says-atomico/"
+  ],
+  "read_by_me": "2026-12-01T00:36Z, from the story file; I did not re-open the primary sources"
+ },
+ "facts_relied_on": [
+  "910 million dollars expected in 2026, 320 million in 2025, 14th to 10th (AICEP, 24 Nov 2026, citing Atomico)",
+  "Tekever round of 580 million dollars, September 2026, named as one of the main factors"
+ ],
+ "checks": {
+  "no_private_person_named": true,
+  "every_fact_has_its_link": true,
+  "british_english_no_em_dashes": true,
+  "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
+  "ai_label": "see labels",
+  "characters": 409,
+  "security_review": "requested, pending",
+  "approved_by_dinis": false,
+  "posted_by_a_person": false
+ },
+ "before_posting": [
+  "Story says Atomico's report was not read for Portugal's numbers; keep 'AICEP reports'.",
+  "Story gives growth as 187%, which does not match its own figures (about 184%); the draft leaves the percentage out.",
+  "No image in the story: ask cl-6.designer for one or post text only (plan question)."
+ ]
+}

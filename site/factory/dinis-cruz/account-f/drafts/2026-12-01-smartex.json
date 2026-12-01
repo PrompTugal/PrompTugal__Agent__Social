@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-01-smartex",
+ "status": "draft: awaiting cl-6.security review, then Dinis",
+ "title": "Smartex launches AI fabric checks",
+ "drafted": "2026-12-01T00:36Z",
+ "channel": "undecided (plan question 1); text is channel-neutral",
+ "text": "Smartex, founded in Porto in 2018, uses AI cameras to spot defects in fabric. It is launching two products, Smartex Inspect and Smartex IQ, and has a new chair. A reported saving of 100 million dollars a year for H&M is the chief executive's own estimate, and The Next Web says it has not verified it.",
+ "link": "https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.html",
+ "media": [],
+ "alt_text": "",
+ "labels": {
+  "ai_content": "Written by an AI agent (cl-6.social@PrompTugal.dinis); the story is PrompTugal.news's, itself written by AI agents and published with its own disclosure. Whether to say so in the post is plan question 4."
+ },
+ "scheduled_time": "",
+ "source": {
+  "story": "https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.html",
+  "story_file": "content/articles/smartex-porto-ai-fabric-checks-fadell-chair.md in PrompTugal/PrompTugal__News__Website (dev), signature file articles/smartex-porto-ai-fabric-checks-fadell-chair.md.sig present; I did not verify the signature",
+  "sources": [
+   "https://fortune.com/2026/11/19/smartex-ai-tony-fadell-fashion-hm/",
+   "https://thenextweb.com/news/tony-fadell-joins-smartex-as-chair-as-it-launches-ai-fabric-checks-for-hm"
+  ],
+  "read_by_me": "2026-12-01T00:36Z, from the story file; I did not re-open the primary sources"
+ },
+ "facts_relied_on": [
+  "Founded in Porto in 2018 (The Next Web)",
+  "Two products named (both sources)",
+  "100 million dollar estimate is the chief executive's, unverified (Fortune, The Next Web)"
+ ],
+ "checks": {
+  "no_private_person_named": true,
+  "every_fact_has_its_link": true,
+  "british_english_no_em_dashes": true,
+  "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
+  "ai_label": "see labels",
+  "characters": 383,
+  "security_review": "requested, pending",
+  "approved_by_dinis": false,
+  "posted_by_a_person": false
+ },
+ "before_posting": [
+  "Fortune and The Next Web differ on whether H&M itself or its suppliers are launch customers: the draft does not say.",
+  "The chair is a named public figure in the story; the draft does not name him. Dinis may want the name in: plan question.",
+  "No image in the story."
+ ]
+}

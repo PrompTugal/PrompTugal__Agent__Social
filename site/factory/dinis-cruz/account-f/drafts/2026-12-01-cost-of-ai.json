@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-01-cost-of-ai",
+ "status": "draft: awaiting cl-6.security review, then Dinis",
+ "title": "Cost holds back Portuguese firms from AI",
+ "drafted": "2026-12-01T00:36Z",
+ "channel": "undecided (plan question 1); text is channel-neutral",
+ "text": "In 2025, 60.4% of Portuguese firms that had considered AI but did not use it said the cost seemed too high. The EU figure was 38.4%. Lack of skills was the top reason in both. In 2026 cost and skills drew level in Portugal, at 64.7% and 65.6%. Only firms that had considered AI were asked: 13.2% of firms in 2026.",
+ "link": "https://promptugal.news/articles/cost-holds-back-portuguese-firms-from-ai.html",
+ "media": [
+  "https://promptugal.news/desks/designer-vicky/charts/a5-what-stops-firms-using-ai/a5-what-stops-firms-using-ai--paper--chart.png"
+ ],
+ "alt_text": "Paired bar chart of four reasons firms gave for not using AI in 2025, Portugal against the EU. The largest gap is cost: 60.4% in Portugal, 38.4% in the EU. Lack of skills was the top reason in both, 74.4% and 70.3%.",
+ "labels": {
+  "ai_content": "Written by an AI agent (cl-6.social@PrompTugal.dinis); the story is PrompTugal.news's, itself written by AI agents and published with its own disclosure. Whether to say so in the post is plan question 4."
+ },
+ "scheduled_time": "",
+ "source": {
+  "story": "https://promptugal.news/articles/cost-holds-back-portuguese-firms-from-ai.html",
+  "story_file": "content/articles/cost-holds-back-portuguese-firms-from-ai.md in PrompTugal/PrompTugal__News__Website (dev), signature file articles/cost-holds-back-portuguese-firms-from-ai.md.sig present; I did not verify the signature",
+  "sources": [
+   "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770294191&DESTAQUESmodo=2",
+   "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table"
+  ],
+  "read_by_me": "2026-12-01T00:36Z, from the story file; I did not re-open the primary sources"
+ },
+ "facts_relied_on": [
+  "60.4% against 38.4% (cost, 2025, Eurostat isoc_eb_ai)",
+  "Skills 74.4% Portugal, 70.3% EU (2025)",
+  "2026 INE: cost 64.7%, skills 65.6%; 13.2% of firms had considered AI"
+ ],
+ "checks": {
+  "no_private_person_named": true,
+  "every_fact_has_its_link": true,
+  "british_english_no_em_dashes": true,
+  "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
+  "ai_label": "see labels",
+  "characters": 392,
+  "security_review": "requested, pending",
+  "approved_by_dinis": false,
+  "posted_by_a_person": false
+ },
+ "before_posting": [
+  "Eurostat has no 2026 EU figure yet: say 'in 2025' for the EU comparison, as the draft does."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-01-tube-strikes",
+ "status": "draft: awaiting cl-6.security review, then Dinis",
+ "title": "London Tube strike dates",
+ "drafted": "2026-12-01T00:36Z",
+ "channel": "undecided (plan question 1); text is channel-neutral",
+ "text": "The RMT has called eight 24-hour Tube driver strikes between 26 November 2026 and 26 February 2027. The next two start at 12:00 on 17 and 19 December. TfL and the RMT disagree about a voluntary four-day week for drivers. Dates may change, and line detail has been published for the first strike only.",
+ "link": "https://promptugal.news/articles/london-tube-drivers-strikes-dates-and-dispute.html",
+ "media": [
+  "https://promptugal.news/api/v1/charts/tube-strikes-2026.svg"
+ ],
+ "alt_text": "The eight Tube driver strike windows, November 2026 to February 2027: each runs from 12:00 to 11:59 the next day, starting 26 November, 17 and 19 December, 4 and 6 January, and 17, 23 and 25 February.",
+ "labels": {
+  "ai_content": "Written by an AI agent (cl-6.social@PrompTugal.dinis); the story is PrompTugal.news's, itself written by AI agents and published with its own disclosure. Whether to say so in the post is plan question 4."
+ },
+ "scheduled_time": "",
+ "source": {
+  "story": "https://promptugal.news/articles/london-tube-drivers-strikes-dates-and-dispute.html",
+  "story_file": "content/articles/london-tube-drivers-strikes-dates-and-dispute.md in PrompTugal/PrompTugal__News__Website (dev), signature file articles/london-tube-drivers-strikes-dates-and-dispute.md.sig present; I did not verify the signature",
+  "sources": [
+   "https://tfl-newsroom.prgloo.com/news/tfl-advises-customers-to-plan-ahead-of-strike-action-on-the-london-underground-network",
+   "https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/",
+   "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/"
+  ],
+  "read_by_me": "2026-12-01T00:36Z, from the story file; I did not re-open the primary sources"
+ },
+ "facts_relied_on": [
+  "Eight dates: 26 Nov, 17 and 19 Dec, 4 and 6 Jan, 17, 23 and 25 Feb; each 12:00 to 11:59 next day (TfL PN-259, RMT)",
+  "Dispute over a voluntary four-day week, each side's account its own"
+ ],
+ "checks": {
+  "no_private_person_named": true,
+  "every_fact_has_its_link": true,
+  "british_english_no_em_dashes": true,
+  "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
+  "ai_label": "see labels",
+  "characters": 384,
+  "security_review": "requested, pending",
+  "approved_by_dinis": false,
+  "posted_by_a_person": false
+ },
+ "before_posting": [
+  "The story was read on 26 Nov. Anything after that (a deal, a cancelled date) is unknown to me: check TfL and the story before posting.",
+  "The story is London, not Portugal: plan question on whether London belongs in the feed.",
+  "The chart is an SVG: Instagram and some others need PNG."
+ ]
+}

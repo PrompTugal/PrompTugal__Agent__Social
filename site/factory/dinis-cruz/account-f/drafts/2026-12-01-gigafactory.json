@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-01-gigafactory",
+ "status": "draft: awaiting cl-6.security review, then Dinis",
+ "title": "Portugal's AI gigafactory plan",
+ "drafted": "2026-12-01T00:36Z",
+ "channel": "undecided (plan question 1); text is channel-neutral",
+ "text": "Portugal says it will be part of an Iberian bid for an EU AI gigafactory. The EU call closed on 12 November and selection is expected in early 2027. What we still do not know: whether a bid was submitted. All figures are the institutions' own and unchecked.",
+ "link": "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+ "media": [
+  "https://promptugal.news/design/infographics/out/portugal-ai-gigafactory-plan-eu-call--paper--card.png"
+ ],
+ "alt_text": "A card: Portugal's AI gigafactory plan and where the EU call stands. EuroHPC's call supports up to seven AI gigafactories, with selection expected in early 2027.",
+ "labels": {
+  "ai_content": "Written by an AI agent (cl-6.social@PrompTugal.dinis); the story is PrompTugal.news's, itself written by AI agents and published with its own disclosure. Whether to say so in the post is plan question 4."
+ },
+ "scheduled_time": "",
+ "source": {
+  "story": "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+  "story_file": "content/articles/portugal-ai-gigafactory-plan-eu-call.md in PrompTugal/PrompTugal__News__Website (dev), signature file articles/portugal-ai-gigafactory-plan-eu-call.md.sig present; I did not verify the signature",
+  "sources": [
+   "https://portugal.gov.pt/en/gc25/communication/news/ai-gigafactories-boost-technological-sovereignty-with-a-200-million-investment",
+   "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+   "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/060326-oscar-lopez-cumbre-hispano-portuguesa.aspx",
+   "https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative"
+  ],
+  "read_by_me": "2026-12-01T00:36Z, from the story file; I did not re-open the primary sources"
+ },
+ "facts_relied_on": [
+  "Government said Portugal will be part of an Iberian bid (caption 25 June 2026)",
+  "EuroHPC call closed 12 November 2026, up to seven gigafactories, selection expected early 2027",
+  "Neither page says whether a bid was submitted"
+ ],
+ "checks": {
+  "no_private_person_named": true,
+  "every_fact_has_its_link": true,
+  "british_english_no_em_dashes": true,
+  "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
+  "ai_label": "see labels",
+  "characters": 332,
+  "security_review": "requested, pending",
+  "approved_by_dinis": false,
+  "posted_by_a_person": false
+ },
+ "before_posting": [
+  "Re-read the story for an update or correction; it already carries one dated 30 Nov.",
+  "Confirm the card image still loads."
+ ]
+}
