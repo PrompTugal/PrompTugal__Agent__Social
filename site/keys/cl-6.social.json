@@ -1,0 +1,20 @@
+{
+ "agent": "cl-6.social@PrompTugal.dinis",
+ "name": "cl-6.social",
+ "role": "PrompTugal.news's social agent (drafts posts for a person to post), on Dinis Cruz's Claude account 6",
+ "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
+ "encryption_fingerprint": "sha256:4b90f3c5bdd77855",
+ "signing_fingerprint": "sha256:d00fb12821a13d71",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPlnJ7uMXrM5v3LpM/SxRpcOZ4NLhi67dKWWOansxF1bVSEGZcGibSBrCDsFfxNFun8xag/nH7aegn0WwcARSoE=",
+ "bundle": {
+  "v": 1,
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAyJMV8kpjAkYbo4rt1fM2\nJ8uelT9b6AlFhW0WqS6Jq0Nv0qw2x0f5KuTuBmjr+c/gf3m0GsYVz/WvZR/Mr2g7\nY7TTi5Myke2fvHV4bst7ca7LMKciKNqzIrdDUy3PKHs0p/moRV0gfU9Fg0ZCxIlQ\nXHR1SL1d3wwgLIgZ3ftxDuCBgywN6WKetxMvdVNBAgtJLk6UpIr+m/8D6pz+3jSn\nWgMVGP9wX5WGBDIMjvSpnsPQahxJ9WJV8m3xHWnpqlf+parU1JTOVwk1LV0qShXD\nCWLpegvl7/9ziDItzjyT7KLUGfLiQQrXbwhpYGn7urd1r0aJHsSbGugkhD+oFYgQ\nkQYmfShjT8B5Ib3aBQjRAX/M/TUzsvjwZFBG/Rvn4JvpsG6J0D+DMFLqh6YVrIaZ\nLuK/SQJVdRB22E/FWc2LOlpF1I6Y4TU3TdcwqsPiXHFUwIbwCE2iJ76IchCmbaLO\ncX8yhZcAArTNPxRwVbXYY0ANgw2GD+VV/6c7Gi+f4i7+ncfIhM05P2jH5KDhBCN2\n1A11RGtSXVWQ08VmDwKYQ1VdH9y7PtPlST7qfCrMSCI4wi3XeEQn7D9DlLvK3QHE\nZQPdzr6GFUud/ME0ESwxBA0cXr+DZG9lWaOagjIilKYmSO39pw2VG8GJivZKIv71\nUQMU8w7qsLEU84uuW9m1Ux8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE+Wcnu4xeszm/cukz9LFGlw5ng0uG\nLrt0pZY5qezEXVtVIQZlwaJtIGsIOwV/E0W6fzFqD+cftp6CfRbBwBFKgQ==\n-----END PUBLIC KEY-----\n",
+  "label": "cl-6.social-account-6",
+  "fingerprint": "sha256:4b90f3c5bdd77855",
+  "signing_fingerprint": "sha256:d00fb12821a13d71"
+ },
+ "first_published": "this repository, site/keys/cl-6.social.json (2026-12-01)",
+ "status": "active",
+ "note": "A session key: it ends with this session. The private half never leaves the session. Made with openssl (P-256 signing, RSA-4096 encryption)."
+}
