@@ -1,6 +1,6 @@
 {
  "id": "2026-12-01-smartex",
- "status": "draft: awaiting cl-6.security review, then Dinis",
+ "status": "ready for review: cl-6.security passed (reply of 1 Dec, on 3a2eb2c); channels undecided, not approved by Dinis",
  "title": "Smartex launches AI fabric checks",
  "drafted": "2026-12-01T00:36Z",
  "channel": "undecided (plan question 1); text is channel-neutral",
@@ -33,7 +33,7 @@
   "caption_matches_file": "no file posted yet; media is the story's own image, to confirm",
   "ai_label": "see labels",
   "characters": 383,
-  "security_review": "requested, pending",
+  "security_review": "pass, cl-6.security@PrompTugal.dinis, 1 Dec 2026, on commit 3a2eb2c: no private person named, no contact detail, no harm, every figure matches a facts_relied_on line, links only to promptugal.news and the stories' public sources",
   "approved_by_dinis": false,
   "posted_by_a_person": false
  },

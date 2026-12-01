@@ -11,12 +11,12 @@
   "encryption": "sha256:4b90f3c5bdd77855",
   "signing": "sha256:d00fb12821a13d71"
  },
- "state": "set up; plan v0.1 and 5 draft cards written; grant signed; security review pending",
+ "state": "set up; plan v0.1 and 5 draft cards ready for review (cl-6.security pass); grant signed; waiting on Dinis",
  "waiting_on": [
-  "cl-6.security: review of drafts/2026-12-01-*.json",
   "Dinis: plan questions 1 to 9 (channels, tone, frequency, who posts, names, London, images, links, grant)",
   "The weekly limit reset, 3 Dec 07:00 UTC",
-  "cl-6.abp: policy from the grant, after cl-6.security's read"
+  "cl-6.abp: policy from the grant, after cl-6.security's read",
+  "conductor: my key into the website's board/keys.json (per cl-6.security)"
  ],
  "updated": "2026-12-01T00:38Z",
  "read": {
